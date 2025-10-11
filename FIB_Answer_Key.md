@@ -348,6 +348,29 @@
 
 ---
 
+## How the Stock Exchange Works (For Dummies) - Answers
+1. networked
+2. sixty 
+3. securities
+4. selling (or issuing)
+5. sixteen (16)
+6. bubble
+7. DAX
+
+---
+
+## Investing Basics: ETFs - Answers
+1. Exchange-traded fund (ETF)
+2. Stocks, bonds
+3. Diversification
+4. Stock exchange
+5. Net asset value (NAV)
+6. Market index
+7. Less
+8. Rising asset prices, dividends
+9. Expense ratio
+10. Dividend
+
 ## Financial Derivatives - Answers
 
 ### Core Concept
